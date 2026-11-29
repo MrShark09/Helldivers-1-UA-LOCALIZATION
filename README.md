@@ -12,7 +12,7 @@
 
 - Поступ перекладу: 20% (26.11.2026)
 
-[Переглянути знімки екрану та сторінку посібника в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3846397581)
+[Переглянути знімки екрану та сторінку посібника в Steam]([https://steamcommunity.com/sharedfiles/filedetails/?id=3846397581](https://steamcommunity.com/sharedfiles/filedetails/?id=3846397581))
 
 ## Завантаження
 
